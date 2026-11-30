@@ -70,9 +70,5 @@ jobs:
           # The tools the code-review command uses, as in the action's own PR review example.
           claude_args: |
             --allowedTools "mcp__github_inline_comment__create_inline_comment,Bash(gh pr comment:*),Bash(gh pr diff:*),Bash(gh pr view:*),Bash(gh pr list:*),Bash(gh issue view:*),Bash(gh issue list:*),Bash(gh search:*)"
-          # TEMPORARY: print the session in the job log, to see why runs stop after a few
-          # seconds (likely the plugin's "skip this PR" check). Only private repos get the
-          # token, so these logs are never public. Remove once reviews post as expected.
-          show_full_output: true
           # See https://github.com/anthropics/claude-code-action/blob/main/docs/usage.md
           # or https://code.claude.com/docs/en/cli-reference for available options
