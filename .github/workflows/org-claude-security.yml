@@ -1,5 +1,11 @@
 name: Claude Security
 
+# PAUSED since 2026-11-30: this workflow is NOT in the "Require org CI" ruleset, so it
+# runs nowhere. The action runs Claude Code, so most of its usage is billed as Claude Code
+# usage, which the org's promotional "API credit (Ultra)" doesn't cover. Scans are run
+# locally with the Claude Security plugin instead. To re-enable, add this file back to the
+# ruleset (org Settings -> Rules -> Require org CI); the org secret is still set.
+#
 # Org-wide pull request security scan, using the Claude Security plugin's GitHub Action.
 # Enforced across every Devilos repo via the "Require org CI" ruleset, so there is
 # deliberately NO copy of this file in each repo.
